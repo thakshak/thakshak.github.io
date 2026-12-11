@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thakshak Gudimetla — Senior Software Engineer &amp; Agentic AI Builder</title>
+  <meta
+    name="description"
+    content="Portfolio of Thakshak Gudimetla — Senior Full-Stack &amp; Distributed Systems Engineer (AWS, Microsoft, Goldman Sachs) building high-throughput cloud infrastructure and agentic AI systems."
+  />
+  <meta property="og:title" content="Thakshak Gudimetla — Distributed Systems &amp; Agentic AI Engineer" />
+  <meta
+    property="og:description"
+    content="9+ years building cloud-scale systems, low-latency APIs, and production AI agents across AWS, Microsoft, and Goldman Sachs."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Glowing PCB Motherboard Background -->
+  <canvas id="pcb-canvas" aria-hidden="true"></canvas>
+  <div class="pcb-vignette" aria-hidden="true"></div>
+
+  <!-- Top System Header / Navigation Bus -->
+  <header class="sys-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Thakshak Gudimetla Home">
+        <span class="brand-chip" aria-hidden="true">
+          <span class="brand-die"></span>
+        </span>
+        <span class="brand-text">THAKSHAK<span class="accent">.SYS</span></span>
+        <span class="status-pill"><span class="led led-emerald"></span>ONLINE</span>
+      </a>
+
+      <nav class="sys-nav" aria-label="Primary Navigation">
+        <a href="#telemetry">Telemetry</a>
+        <a href="#experience">Compute Nodes</a>
+        <a href="#projects">Modules</a>
+        <a href="#specs">Specs</a>
+        <a href="#contact">I/O Ports</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://github.com/thakshak" target="_blank" rel="noopener noreferrer" class="btn-chip">
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/thakshak-gudimetla" target="_blank" rel="noopener noreferrer" class="btn-chip btn-chip-cyan">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: Illuminated CPU Socket & Overview -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="silkscreen-tag">
+            <span class="led led-cyan"></span>
+            SYS_LOC: SEATTLE, WA &nbsp;//&nbsp; 9+ YRS CLOUD &amp; AI ENGINEERING
+          </div>
+          <h1>Thakshak <span class="text-glow">Gudimetla</span></h1>
+          <p class="hero-role">
+            Senior Full-Stack &amp; Distributed Systems Engineer &middot; Agentic AI Builder
+          </p>
+          <p class="hero-bio">
+            Architecting multi-region cloud platforms, low-latency APIs, and production LLM
+            agents across <strong>AWS</strong>, <strong>Microsoft</strong>, and
+            <strong>Goldman Sachs</strong>. I turn complex supply chain, capacity planning,
+            and financial constraints into fast, resilient software—and build open-source
+            agent memory, WebAssembly, and hardware tools on the side.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Inspect Modules</span>
+              <span class="btn-kbd">&darr;</span>
+            </a>
+            <a href="https://github.com/thakshak" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub Profile &#8599;
+            </a>
+            <button type="button" class="btn btn-ghost" id="copy-email-hero" data-email="thakshakg93@gmail.com">
+              <span class="copy-label">Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Glowing Motherboard / CPU Rig -->
+        <div class="hero-rig" aria-label="Interactive hardware architecture overview">
+          <div class="rig-frame">
+            <div class="rig-chrome">
+              <span class="mono-label">BOARD_REV: TG-2026.12</span>
+              <span class="mono-label text-emerald">TEMP: OPTIMAL &middot; BUS: ACTIVE</span>
+            </div>
+
+            <svg class="motherboard-svg" viewBox="0 0 520 390" role="img" aria-label="Glowing CPU and connected system modules">
+              <defs>
+                <filter id="glow-cyan" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+                <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="2.5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+                <linearGradient id="cpu-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#132238" />
+                  <stop offset="50%" stop-color="#0B1320" />
+                  <stop offset="100%" stop-color="#111C2E" />
+                </linearGradient>
+                <linearGradient id="die-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00E5FF" />
+                  <stop offset="50%" stop-color="#A855F7" />
+                  <stop offset="100%" stop-color="#10F5A0" />
+                </linearGradient>
+              </defs>
+
+              <!-- Subtle PCB Copper Grid -->
+              <g class="pcb-bg-traces" stroke="rgba(148,163,184,0.12)" stroke-width="1" fill="none">
+                <path d="M20 40 H110 L130 60 H200" />
+                <path d="M500 40 H410 L390 60 H320" />
+                <path d="M20 350 H120 L145 325 H210" />
+                <path d="M500 350 H400 L375 325 H310" />
+                <circle cx="20" cy="40" r="3" />
+                <circle cx="500" cy="40" r="3" />
+                <circle cx="20" cy="350" r="3" />
+                <circle cx="500" cy="350" r="3" />
+              </g>
+
+              <!-- Active Bus Traces (CPU -> 4 Peripheral Modules) -->
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <!-- Trace 1: Top-Left (NPU / AI) -->
+                <path class="bus-trace" data-bus="npu" d="M210 155 L175 155 L155 120 L155 96" stroke="#A855F7" stroke-width="2.2" opacity="0.5" />
+                <path class="bus-pulse" data-bus="npu" d="M210 155 L175 155 L155 120 L155 96" stroke="#D8B4FE" stroke-width="2.5" filter="url(#glow-soft)" />
+
+                <!-- Trace 2: Top-Right (Cloud Compute) -->
+                <path class="bus-trace" data-bus="cloud" d="M310 155 L345 155 L365 120 L365 96" stroke="#00E5FF" stroke-width="2.2" opacity="0.5" />
+                <path class="bus-pulse pulse-delay-1" data-bus="cloud" d="M310 155 L345 155 L365 120 L365 96" stroke="#7DF9FF" stroke-width="2.5" filter="url(#glow-soft)" />
+
+                <!-- Trace 3: Bottom-Left (Low-Latency / RAM) -->
+                <path class="bus-trace" data-bus="perf" d="M210 235 L175 235 L155 270 L155 294" stroke="#10F5A0" stroke-width="2.2" opacity="0.5" />
+                <path class="bus-pulse pulse-delay-2" data-bus="perf" d="M210 235 L175 235 L155 270 L155 294" stroke="#6EE7B7" stroke-width="2.5" filter="url(#glow-soft)" />
+
+                <!-- Trace 4: Bottom-Right (Data & Ledger Integrity) -->
+                <path class="bus-trace" data-bus="integrity" d="M310 235 L345 235 L365 270 L365 294" stroke="#FFB020" stroke-width="2.2" opacity="0.5" />
+                <path class="bus-pulse pulse-delay-3" data-bus="integrity" d="M310 235 L345 235 L365 270 L365 294" stroke="#FDE68A" stroke-width="2.5" filter="url(#glow-soft)" />
+              </g>
+
+              <!-- CPU Socket Contact Pins (Gold) -->
+              <g class="cpu-pins" stroke="#FFB020" stroke-width="2" opacity="0.72">
+                <!-- Top pins -->
+                <line x1="224" y1="126" x2="224" y2="136" /><line x1="236" y1="126" x2="236" y2="136" />
+                <line x1="248" y1="126" x2="248" y2="136" /><line x1="260" y1="126" x2="260" y2="136" />
+                <line x1="272" y1="126" x2="272" y2="136" /><line x1="284" y1="126" x2="284" y2="136" />
+                <line x1="296" y1="126" x2="296" y2="136" />
+                <!-- Bottom pins -->
+                <line x1="224" y1="254" x2="224" y2="264" /><line x1="236" y1="254" x2="236" y2="264" />
+                <line x1="248" y1="254" x2="248" y2="264" /><line x1="260" y1="254" x2="260" y2="264" />
+                <line x1="272" y1="254" x2="272" y2="264" /><line x1="284" y1="254" x2="284" y2="264" />
+                <line x1="296" y1="254" x2="296" y2="264" />
+                <!-- Left pins -->
+                <line x1="196" y1="158" x2="206" y2="158" /><line x1="196" y1="170" x2="206" y2="170" />
+                <line x1="196" y1="182" x2="206" y2="182" /><line x1="196" y1="194" x2="206" y2="194" />
+                <line x1="196" y1="206" x2="206" y2="206" /><line x1="196" y1="218" x2="206" y2="218" />
+                <line x1="196" y1="230" x2="206" y2="230" />
+                <!-- Right pins -->
+                <line x1="314" y1="158" x2="324" y2="158" /><line x1="314" y1="170" x2="324" y2="170" />
+                <line x1="314" y1="182" x2="324" y2="182" /><line x1="314" y1="194" x2="324" y2="194" />
+                <line x1="314" y1="206" x2="324" y2="206" /><line x1="314" y1="218" x2="324" y2="218" />
+                <line x1="314" y1="230" x2="324" y2="230" />
+              </g>
+
+              <!-- Central CPU Package -->
+              <g class="cpu-package">
+                <rect x="206" y="136" width="108" height="118" rx="10" fill="url(#cpu-grad)" stroke="url(#die-ring)" stroke-width="2" filter="url(#glow-cyan)" />
+                <rect x="218" y="148" width="84" height="94" rx="6" fill="#070C14" stroke="rgba(0,229,255,0.45)" stroke-width="1" />
+                <!-- Silicon wafer inner micro-die -->
+                <rect x="234" y="164" width="52" height="52" rx="4" fill="rgba(0,229,255,0.08)" stroke="#00E5FF" stroke-width="1.2" class="cpu-die-pulse" />
+                <text x="260" y="187" text-anchor="middle" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">TG-9X</text>
+                <text x="260" y="203" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600">CORE SYS</text>
+                <text x="260" y="233" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="7.5">AWS &middot; MSFT &middot; GS</text>
+                <!-- Pin-1 orientation triangle -->
+                <polygon points="212,248 220,248 212,240" fill="#FFB020" />
+              </g>
+
+              <!-- Peripheral Node 1: NPU / Agentic AI -->
+              <g class="hw-node is-active" data-node="npu" tabindex="0" role="button" aria-label="NPU Agentic AI Module">
+                <rect x="28" y="28" width="182" height="68" rx="8" fill="#0B111C" stroke="#A855F7" stroke-width="1.5" />
+                <circle cx="44" cy="45" r="3.5" fill="#A855F7" filter="url(#glow-soft)" />
+                <text x="55" y="48" fill="#D8B4FE" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">NPU // AGENTIC AI</text>
+                <text x="40" y="67" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="600">Bedrock RAG &amp; Strands</text>
+                <text x="40" y="83" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">Triage 30m &rarr; &lt;5m &middot; 65&#9733;</text>
+              </g>
+
+              <!-- Peripheral Node 2: Cloud Compute -->
+              <g class="hw-node" data-node="cloud" tabindex="0" role="button" aria-label="Cloud Compute Module">
+                <rect x="310" y="28" width="182" height="68" rx="8" fill="#0B111C" stroke="#00E5FF" stroke-width="1.5" />
+                <circle cx="326" cy="45" r="3.5" fill="#00E5FF" filter="url(#glow-soft)" />
+                <text x="337" y="48" fill="#7DF9FF" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">CLUSTER // SCALE</text>
+                <text x="322" y="67" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="600">AWS PLM &amp; Azure AKS</text>
+                <text x="322" y="83" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">45 &rarr; 12,000+ Parallel Jobs</text>
+              </g>
+
+              <!-- Peripheral Node 3: High-Speed RAM / Latency -->
+              <g class="hw-node" data-node="perf" tabindex="0" role="button" aria-label="Low-Latency Performance Module">
+                <rect x="28" y="294" width="182" height="68" rx="8" fill="#0B111C" stroke="#10F5A0" stroke-width="1.5" />
+                <circle cx="44" cy="311" r="3.5" fill="#10F5A0" filter="url(#glow-soft)" />
+                <text x="55" y="314" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">RAM // LOW LATENCY</text>
+                <text x="40" y="333" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="600">6K TPS &amp; &lt;3s Loads</text>
+                <text x="40" y="349" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">3.6&times; Latency &middot; &gt;50% Mem Cut</text>
+              </g>
+
+              <!-- Peripheral Node 4: Financial & Data Integrity -->
+              <g class="hw-node" data-node="integrity" tabindex="0" role="button" aria-label="Data and Ledger Integrity Module">
+                <rect x="310" y="294" width="182" height="68" rx="8" fill="#0B111C" stroke="#FFB020" stroke-width="1.5" />
+                <circle cx="326" cy="311" r="3.5" fill="#FFB020" filter="url(#glow-soft)" />
+                <text x="337" y="314" fill="#FDE68A" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">BUS // INTEGRITY</text>
+                <text x="322" y="333" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="600">Atomic Data &amp; SQS</text>
+                <text x="322" y="349" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">90% Recon Cut &middot; 3d &rarr; 30m</text>
+              </g>
+            </svg>
+
+            <!-- Live OLED Telemetry Readout -->
+            <div class="oled-readout" id="rig-readout" aria-live="polite">
+              <span class="oled-prefix">[NPU]</span>
+              <span class="oled-msg">Built Strands Agents PR Reviewer &amp; On-Call Investigator + Bedrock RAG (30m &rarr; &lt;5m triage) and open-source ReasoningBank (65&#9733;).</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benchmark Telemetry Strip -->
+    <section id="telemetry" class="telemetry-section">
+      <div class="container">
+        <div class="telemetry-grid">
+          <div class="metric-card">
+            <span class="metric-code">CLK_SCALE</span>
+            <span class="metric-value text-cyan">12,000+</span>
+            <span class="metric-desc">Parallel solver jobs on AKS (scaled from 45; cost $6K &rarr; &lt;$1.2K)</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-code">LATENCY_OPT</span>
+            <span class="metric-value text-emerald">60s &rarr; &lt;3s</span>
+            <span class="metric-desc">Planning Pipelines dashboard via parallelized Cosmos DB partitions</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-code">THROUGHPUT</span>
+            <span class="metric-value text-amber">3.6&times;</span>
+            <span class="metric-desc">TagService latency gain at 6,000 TPS via Java concurrency redesign</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-code">AGENT_OPS</span>
+            <span class="metric-value text-violet">30m &rarr; &lt;5m</span>
+            <span class="metric-desc">On-call triage cut via Strands Agents &amp; Amazon Bedrock RAG</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-code">AUTOMATION</span>
+            <span class="metric-value text-emerald">90%</span>
+            <span class="metric-desc">Financial reconciliation cut (~3.5 hrs/day saved) &amp; Bicep IaC setup</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-code">OPEN_SOURCE</span>
+            <span class="metric-value text-amber">87&#9733;</span>
+            <span class="metric-desc">Across ReasoningBank (65&#9733;), AM2320 C++ (12&#9733;), &amp; textToLipSync (10&#9733;)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience: Compute Nodes / Career Timeline -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// COMPUTE_NODES</span>
+          <h2>Production Experience</h2>
+          <p>High-stakes cloud platforms, distributed backends, full-stack workflows, and agentic AI across three enterprise domains.</p>
+        </div>
+
+        <div class="nodes-timeline">
+          <!-- AWS -->
+          <article class="node-card node-amber reveal">
+            <div class="node-rail-dot" aria-hidden="true"></div>
+            <div class="node-header">
+              <div>
+                <span class="node-id">NODE_01 // ACTIVE</span>
+                <h3>SDE-II &mdash; AWS (Supply Chain - PLM)</h3>
+              </div>
+              <div class="node-meta">
+                <span>Seattle, WA</span>
+                <span class="meta-sep">&middot;</span>
+                <span>May 2025 &ndash; Present</span>
+              </div>
+            </div>
+            <ul class="node-list">
+              <li>Architect globally distributed, multi-region backend systems for Amazon's Tier-1 Product Lifecycle Management (PLM) platform serving AWS Data Centers, Amazon Devices, Physical Stores, and external vendors.</li>
+              <li>Designed and directly built a self-serve <strong>Material Class Management</strong> system (Java, TypeScript, GraphQL) with validation, approvals, and versioned rollbacks—eliminating manual ticketing and cutting turnaround from <strong>3 days to 30 minutes</strong>.</li>
+              <li>Built LLM-powered <strong>PR Reviewer</strong> and <strong>On-Call Investigator</strong> agents using Strands Agents and engineered the team's <strong>Amazon Bedrock RAG</strong> pipeline (reusable skills, prompts, MCPs, observability), cutting initial on-call triage from <strong>30 minutes to under 5 minutes</strong>.</li>
+              <li>Improved <strong>TagService</strong> latency by <strong>3.6&times; at 6,000 TPS</strong> by redesigning Java multi-threading (thread pool 2 &rarr; 20), and eliminated dangling locks via <strong>AWS SQS</strong> asynchronous workflows (saving 2 hours/incident).</li>
+              <li>Led multi-team Manufacturer UUID primary-key migration across 5 services and 3 teams while delivering a minimal-change unblock for a 1-month Context-Specific Part Qualifiers (CSPQ) deadline; authored team-approved Data Migration SOP (~720K writes/hr vs. 5M event replay).</li>
+            </ul>
+            <div class="tag-row">
+              <span>Java</span><span>TypeScript</span><span>GraphQL</span><span>Python</span><span>AWS SQS</span><span>DynamoDB</span><span>Redis</span><span>Amazon Bedrock</span><span>Strands Agents</span><span>MCP</span><span>Cursor / Claude / Gemini</span>
+            </div>
+          </article>
+
+          <!-- Microsoft -->
+          <article class="node-card node-cyan reveal">
+            <div class="node-rail-dot" aria-hidden="true"></div>
+            <div class="node-header">
+              <div>
+                <span class="node-id">NODE_02 // CLOUD_SCALE</span>
+                <h3>SWE-II &mdash; Microsoft (Azure Capacity Planning)</h3>
+              </div>
+              <div class="node-meta">
+                <span>Redmond, WA</span>
+                <span class="meta-sep">&middot;</span>
+                <span>Aug 2021 &ndash; May 2025</span>
+              </div>
+            </div>
+            <ul class="node-list">
+              <li>Rearchitected the Azure Capacity Planning Solver Orchestrator (ZIP &rarr; ZipV2) to asynchronous graph-linked workflows on <strong>Azure Service Bus, Docker, and Kubernetes (AKS)</strong>—cutting trigger latency from <strong>60s to 6s</strong>, scaling parallel capacity from <strong>45 to 12,000+</strong>, and cutting costs from <strong>$6,000 to under $1,200</strong>.</li>
+              <li>Optimized the Planning Pipelines dashboard from <strong>60s to under 3s</strong> via parallelized Cosmos DB partition queries with configurable date scoping; separated background jobs from the core web app to cut peak memory by <strong>&gt;50%</strong> (off a 32GB SKU) and lift CSAT from <strong>58% to 66%</strong>.</li>
+              <li>Proposed and led migration of the ~200-solver ZIP Graph from Cosmos Gremlin to versioned JSON in <strong>Cosmos NoSQL DB</strong> with PR-governed updates and instant POR rollback, achieving <strong>zero service issues across ~18 months</strong>.</li>
+              <li>Directly built <strong>React, Redux, and TypeScript</strong> UIs for ZipV2 execution transparency (10/10 CSAT, shipped in 2 weeks) and self-serve solver version tagging with automated expiry cleanup; automated CI/CD &amp; <strong>Bicep IaC</strong> (90% faster setup) and remediated SQL injection across all .NET APIs.</li>
+            </ul>
+            <div class="tag-row">
+              <span>C# / .NET Core</span><span>React</span><span>Redux</span><span>TypeScript</span><span>Kubernetes (AKS)</span><span>Docker</span><span>Azure Service Bus</span><span>Cosmos DB</span><span>Redis</span><span>Bicep IaC</span><span>Entra ID / OAuth 2.0</span>
+            </div>
+          </article>
+
+          <!-- Goldman Sachs -->
+          <article class="node-card node-blue reveal">
+            <div class="node-rail-dot" aria-hidden="true"></div>
+            <div class="node-header">
+              <div>
+                <span class="node-id">NODE_03 // FINTECH_CORE</span>
+                <h3>SDE-II &mdash; Goldman Sachs (Treasury - Funding Planning)</h3>
+              </div>
+              <div class="node-meta">
+                <span>Salt Lake City, UT</span>
+                <span class="meta-sep">&middot;</span>
+                <span>Apr 2019 &ndash; Jul 2021</span>
+              </div>
+            </div>
+            <ul class="node-list">
+              <li>Built an automated financial report validation framework and transparent UI after shadowing NYC business partners—cutting reconciliation time by <strong>90%</strong> and saving <strong>~3.5 hours daily</strong> across ~30 datasets.</li>
+              <li>Built an atomic, integrity-preserving database archiving tool from scratch in <strong>Python</strong> to safely archive expired financial transactions, alongside Python APIs for internal treasury consumers.</li>
+              <li>Optimized Treasury Funding Bond Booking business logic, reducing execution runtime from <strong>3 hours to under 1 hour</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span>Python</span><span>Docker</span><span>Kubernetes</span><span>SQL</span><span>Sybase IQ</span><span>DB2</span><span>ETL</span><span>SLang</span>
+            </div>
+          </article>
+
+          <!-- Earlier Nodes -->
+          <div class="early-nodes-grid">
+            <article class="node-card node-compact reveal">
+              <div class="node-header">
+                <div>
+                  <span class="node-id">NODE_04 // ACADEMIA</span>
+                  <h3>Teaching Associate &mdash; CSU, San Bernardino</h3>
+                </div>
+                <div class="node-meta"><span>Sep 2016 &ndash; Dec 2018</span></div>
+              </div>
+              <p class="node-summary">
+                Taught undergraduate C++, Object-Oriented Programming, STL &amp; Data Structures, Analysis of Algorithms, Assembly Programming, Operating Systems, and Automata Theory.
+              </p>
+            </article>
+
+            <article class="node-card node-compact reveal">
+              <div class="node-header">
+                <div>
+                  <span class="node-id">NODE_05 // FOUNDATIONS</span>
+                  <h3>Software Developer &mdash; Tammina Infotech</h3>
+                </div>
+                <div class="node-meta"><span>Apr 2014 &ndash; Feb 2016</span></div>
+              </div>
+              <p class="node-summary">
+                Built Python backend microservices and RESTful APIs (Django REST Framework, Flask-RESTful, SQLAlchemy, PostgreSQL, MySQL), ETL scripts (Pandas/NumPy/Bash), and Git/Jenkins CI pipelines.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects: Expansion Slots (Verified from github.com/thakshak) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-kicker">// EXPANSION_SLOTS</span>
+            <h2>Open-Source &amp; Personal Projects</h2>
+            <p>Agent memory frameworks, DuckDB-WASM data tools, Rust/WebAssembly multiplayer engines, and embedded C++ libraries.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All (9)</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Agents</button>
+            <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false">Systems &amp; Data</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Games</button>
+            <button type="button" class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">Hardware &amp; C++</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. ReasoningBank -->
+          <article class="module-card accent-violet reveal" data-category="ai">
+            <div class="module-top">
+              <span class="slot-id">SLOT_01 // NPU_MEM</span>
+              <span class="badge badge-gold">&#9733; 65 &middot; 5 forks</span>
+            </div>
+            <h3>ReasoningBank</h3>
+            <p>
+              Python AI agent memory framework converting an agent's interaction traces—both successes and failures—into reusable high-level reasoning strategies. Supports ChromaDB &amp; JSON backends, LangChain LCEL, and Memory-aware Test-Time Scaling (MaTTS).
+            </p>
+            <div class="tag-row">
+              <span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Ollama</span><span>Embeddings</span>
+            </div>
+            <div class="module-links">
+              <a href="https://github.com/thakshak/ReasoningBank" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-primary">
+                GitHub Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. AI System Design Mock Interviewer -->
+          <article class="module-card accent-cyan reveal" data-category="ai web">
+            <div class="module-top">
+              <span class="slot-id">SLOT_02 // DISPLAY_AI</span>
+              <span class="badge badge-live"><span class="led led-emerald"></span>LIVE APP</span>
+            </div>
+            <h3>AI System Design Mock Interviewer</h3>
+            <p>
+              Split-screen browser mock interviewer combining staged system design interviews with an interactive Fabric.js architecture whiteboard—submitting diagram snapshots directly into the AI chat for visual critique and feedback.
+            </p>
+            <div class="tag-row">
+              <span>JavaScript</span><span>Fabric.js</span><span>Split.js</span><span>Puter.js</span><span>HTML/CSS</span>
+            </div>
+            <div class="module-links">
+              <a href="https://thakshakg.github.io/ai-mock-system-design-interviewer/" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-live">
+                Launch Live App &#8599;
+              </a>
+              <a href="https://github.com/thakshak/ai-mock-system-design-interviewer" target="_blank" rel="noopener noreferrer" class="mod-link">
+                Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. ParQuery -->
+          <article class="module-card accent-emerald reveal" data-category="data ai">
+            <div class="module-top">
+              <span class="slot-id">SLOT_03 // NVME_WASM</span>
+              <span class="badge badge-tech">DuckDB-WASM</span>
+            </div>
+            <h3>ParQuery</h3>
+            <p>
+              Zero-backend browser SQL workbench for querying Apache Parquet datasets on AWS S3, Cloudflare R2, GCS, Azure Blob, or local disk—featuring automatic schema inference, multi-file joins, and AI natural-language-to-SQL generation.
+            </p>
+            <div class="tag-row">
+              <span>DuckDB-WASM</span><span>SQL</span><span>JavaScript</span><span>Puter.js</span><span>Docker</span>
+            </div>
+            <div class="module-links">
+              <a href="https://github.com/thakshak/Parquery" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-primary">
+                GitHub Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Battle of Matsya -->
+          <article class="module-card accent-amber reveal" data-category="web data">
+            <div class="module-top">
+              <span class="slot-id">SLOT_04 // WASM_NET</span>
+              <span class="badge badge-live"><span class="led led-emerald"></span>LIVE GAME</span>
+            </div>
+            <h3>Battle of Matsya: Shadows in the Court</h3>
+            <p>
+              Serverless 5&ndash;10 player turn-based social deduction browser game powered by a host-authoritative Rust engine compiled to WebAssembly with cross-device room-code multiplayer over MQTT-over-WSS.
+            </p>
+            <div class="tag-row">
+              <span>Rust</span><span>WebAssembly</span><span>MQTT / WSS</span><span>JavaScript</span><span>GitHub Pages</span>
+            </div>
+            <div class="module-links">
+              <a href="https://thakshak.github.io/CourtOfDisguisesKingdomOfMatsya/" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-live">
+                Play Live &#8599;
+              </a>
+              <a href="https://github.com/thakshak/CourtOfDisguisesKingdomOfMatsya" target="_blank" rel="noopener noreferrer" class="mod-link">
+                Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. PromptHelper -->
+          <article class="module-card accent-violet reveal" data-category="ai web">
+            <div class="module-top">
+              <span class="slot-id">SLOT_05 // PROMPT_DSP</span>
+              <span class="badge badge-tech">MIT</span>
+            </div>
+            <h3>PromptHelper</h3>
+            <p>
+              Dark-mode prompt engineering studio that transforms raw prompts into structured meta-prompts with persona presets, density sliders, negative-constraint switches, and Chain-of-Thought modifiers.
+            </p>
+            <div class="tag-row">
+              <span>Tailwind CSS</span><span>JavaScript</span><span>Puter.js</span><span>Prompt Eng</span>
+            </div>
+            <div class="module-links">
+              <a href="https://github.com/thakshak/PromptHelper" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-primary">
+                GitHub Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Interactive Algorithm Visualizations -->
+          <article class="module-card accent-cyan reveal" data-category="web data">
+            <div class="module-top">
+              <span class="slot-id">SLOT_06 // ALU_VIZ</span>
+              <span class="badge badge-live"><span class="led led-emerald"></span>LIVE APP</span>
+            </div>
+            <h3>Interactive Algorithm Visualizations</h3>
+            <p>
+              Interactive step-by-step web visualizers demystifying non-trivial coding problems—including Job Scheduling, Beautiful Towers I &amp; II, and Robot Print—hosted directly on GitHub Pages.
+            </p>
+            <div class="tag-row">
+              <span>Algorithms</span><span>HTML/CSS</span><span>JavaScript</span><span>GitHub Pages</span>
+            </div>
+            <div class="module-links">
+              <a href="https://thakshak.github.io/Visualizations/" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-live">
+                Launch Visualizers &#8599;
+              </a>
+              <a href="https://github.com/thakshak/Visualizations" target="_blank" rel="noopener noreferrer" class="mod-link">
+                Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. AM2320 C++ Sensor Library -->
+          <article class="module-card accent-emerald reveal" data-category="hardware">
+            <div class="module-top">
+              <span class="slot-id">SLOT_07 // I2C_GPIO</span>
+              <span class="badge badge-gold">&#9733; 12 &middot; 14 forks</span>
+            </div>
+            <h3>AM2320 C++ Sensor Library</h3>
+            <p>
+              Lightweight open-source C++ I2C driver for the Aosong AM2320 digital temperature and humidity sensor, built for Arduino and ESP8266 microcontrollers using Wire.h.
+            </p>
+            <div class="tag-row">
+              <span>C++</span><span>I2C</span><span>Arduino</span><span>ESP8266</span><span>Embedded</span>
+            </div>
+            <div class="module-links">
+              <a href="https://github.com/thakshak/AM2320" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-primary">
+                GitHub Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 8. NatureParkHD -->
+          <article class="module-card accent-amber reveal" data-category="web data">
+            <div class="module-top">
+              <span class="slot-id">SLOT_08 // GPU_RUST</span>
+              <span class="badge badge-tech">Rust 2024</span>
+            </div>
+            <h3>NatureParkHD</h3>
+            <p>
+              Native Rust HD resurrection of the classic Nokia S40 puzzle game with 4 game modes, custom grids, procedural 64&times;64 colorblind-friendly sprites with Scale2x smoothing, and authentic Nokia OTT buzzer audio.
+            </p>
+            <div class="tag-row">
+              <span>Rust</span><span>Macroquad</span><span>Rodio</span><span>Serde</span>
+            </div>
+            <div class="module-links">
+              <a href="https://github.com/thakshak/NatureParkHD" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-primary">
+                GitHub Source &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 9. textToLipSync -->
+          <article class="module-card accent-cyan reveal" data-category="hardware data">
+            <div class="module-top">
+              <span class="slot-id">SLOT_09 // AUDIO_RIG</span>
+              <span class="badge badge-gold">&#9733; 10 &middot; 4 forks</span>
+            </div>
+            <h3>textToLipSync</h3>
+            <p>
+              Python package for Autodesk Maya that translates input text into CMU Pronouncing Dictionary phoneme sequences, maps jaw/lip/tongue rig poses, and automates facial animation keyframing.
+            </p>
+            <div class="tag-row">
+              <span>Python</span><span>Maya API</span><span>CMUdict</span><span>Automation</span>
+            </div>
+            <div class="module-links">
+              <a href="https://github.com/thakshak/textToLipSync" target="_blank" rel="noopener noreferrer" class="mod-link mod-link-primary">
+                GitHub Source &#8599;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hardware Specs: Technical Stack Matrix -->
+    <section id="specs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// HARDWARE_SPECS</span>
+          <h2>Technical Stack Matrix</h2>
+          <p>Production languages, cloud infrastructure, data stores, and agentic AI tooling verified across shipped systems.</p>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-panel reveal">
+            <div class="spec-title"><span class="led led-cyan"></span>CPU // LANGUAGES</div>
+            <div class="spec-chips">
+              <span>Python</span><span>TypeScript</span><span>Java</span><span>C#</span><span>Rust</span>
+              <span>C / C++</span><span>JavaScript</span><span>SQL</span><span>GraphQL</span><span>Bash</span>
+              <span>Apache Gremlin</span><span>SLang</span>
+            </div>
+          </div>
+
+          <div class="spec-panel reveal">
+            <div class="spec-title"><span class="led led-violet"></span>NPU // AI &amp; AGENTIC SYSTEMS</div>
+            <div class="spec-chips">
+              <span>Amazon Bedrock</span><span>Strands Agents</span><span>RAG Pipelines</span><span>Multi-Agent Orchestration</span>
+              <span>MCP</span><span>LangChain</span><span>ChromaDB</span><span>Claude</span>
+              <span>Cursor</span><span>Gemini</span><span>Kiro</span><span>GitHub Copilot</span>
+            </div>
+          </div>
+
+          <div class="spec-panel reveal">
+            <div class="spec-title"><span class="led led-emerald"></span>MEM &amp; BUS // DATA &amp; MESSAGING</div>
+            <div class="spec-chips">
+              <span>PostgreSQL</span><span>Redis</span><span>DynamoDB</span><span>Azure Cosmos DB</span>
+              <span>DuckDB-WASM</span><span>MySQL</span><span>DB2</span><span>Sybase IQ</span>
+              <span>Neo4j</span><span>AWS SQS</span><span>Azure Service Bus</span><span>Azure Event Grid</span>
+            </div>
+          </div>
+
+          <div class="spec-panel reveal">
+            <div class="spec-title"><span class="led led-amber"></span>CHASSIS // CLOUD, UI &amp; INFRA</div>
+            <div class="spec-chips">
+              <span>AWS</span><span>Azure Cloud</span><span>Kubernetes (AKS)</span><span>Docker</span>
+              <span>WebAssembly</span><span>React</span><span>Redux</span><span>Spring Boot</span>
+              <span>.NET Core</span><span>Django / Flask</span><span>Bicep (IaC)</span><span>Prometheus &amp; Grafana</span>
+              <span>OAuth 2.0 / RBAC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Firmware & I/O: Education, Certifications & Contact -->
+    <section id="contact" class="section section-last">
+      <div class="container firmware-grid">
+        <div class="firmware-panel reveal">
+          <span class="section-kicker">// SYSTEM_FIRMWARE</span>
+          <h2>Education &amp; Credentials</h2>
+
+          <div class="edu-block">
+            <div class="edu-item">
+              <div>
+                <h4>M.Sc. in Computer Science</h4>
+                <p>California State University, San Bernardino &middot; GPA 3.65</p>
+              </div>
+              <span class="mono-dim">2016 &ndash; 2018</span>
+            </div>
+            <div class="edu-item">
+              <div>
+                <h4>B.Tech. in Computer Science</h4>
+                <p>Andhra University, India</p>
+              </div>
+              <span class="mono-dim">2010 &ndash; 2015</span>
+            </div>
+          </div>
+
+          <div class="certs-block">
+            <span class="mono-label">CERTIFICATIONS &amp; HONORS</span>
+            <ul>
+              <li><strong>Agentic AI: Context Engineering</strong> &mdash; Amazon (Sep 2026)</li>
+              <li><strong>Agentic AI Applications: From Concept to Code</strong> &mdash; Amazon (Sep 2025)</li>
+              <li><strong>Prompt Engineering for Developers</strong> &mdash; DeepLearning.AI (Aug 2023)</li>
+              <li><strong>2nd Prize, TCS CodeVita 2k13</strong> &mdash; 132,000 participants nationwide</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="io-panel reveal">
+          <span class="section-kicker">// IO_PORTS</span>
+          <h2>Connect</h2>
+          <p class="io-lead">
+            Based in <strong>Seattle, WA</strong>. Always open to conversations around distributed
+            backend architecture, developer productivity, and applied agentic AI.
+          </p>
+
+          <div class="io-ports">
+            <a href="mailto:thakshakg93@gmail.com" class="io-port">
+              <span class="port-tag">PORT_01 // MAIL</span>
+              <span class="port-val">thakshakg93@gmail.com</span>
+              <span class="port-arrow">&#8599;</span>
+            </a>
+            <a href="https://github.com/thakshak" target="_blank" rel="noopener noreferrer" class="io-port">
+              <span class="port-tag">PORT_02 // CODE</span>
+              <span class="port-val">github.com/thakshak</span>
+              <span class="port-arrow">&#8599;</span>
+            </a>
+            <a href="https://www.linkedin.com/in/thakshak-gudimetla" target="_blank" rel="noopener noreferrer" class="io-port">
+              <span class="port-tag">PORT_03 // NET</span>
+              <span class="port-val">linkedin.com/in/thakshak-gudimetla</span>
+              <span class="port-arrow">&#8599;</span>
+            </a>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-full" id="copy-email-footer" data-email="thakshakg93@gmail.com">
+            <span class="copy-label">Copy Email Address</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sys-footer">
+    <div class="container footer-inner">
+      <span class="mono-dim">&copy; <span id="year">2026</span> Thakshak Gudimetla &middot; Built on Dark Silicon</span>
+      <span class="mono-dim">ZERO-BUILD STATIC &middot; GITHUB PAGES READY</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
